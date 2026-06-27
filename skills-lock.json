@@ -1,0 +1,43 @@
+{
+  "skills": {
+    "setup-matt-pocock-skills": {
+      "version": "1.0"
+    },
+    "tdd": {
+      "version": "1.0"
+    },
+    "design-an-interface": {
+      "version": "1.0"
+    },
+    "handoff": {
+      "version": "1.0"
+    },
+    "domain-modeling": {
+      "version": "1.0"
+    },
+    "triage": {
+      "version": "1.0"
+    },
+    "to-issues": {
+      "version": "1.0"
+    },
+    "to-prd": {
+      "version": "1.0"
+    },
+    "diagnosing-bugs": {
+      "version": "1.0"
+    },
+    "review": {
+      "version": "1.0"
+    },
+    "request-refactor-plan": {
+      "version": "1.0"
+    },
+    "improve-codebase-architecture": {
+      "version": "1.0"
+    },
+    "qa": {
+      "version": "1.0"
+    }
+  }
+}
